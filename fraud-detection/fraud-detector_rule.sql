@@ -1,0 +1,1 @@
+select * from fraud_detector_rule

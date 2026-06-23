@@ -1,0 +1,1 @@
+select 'hour_of_day', round(avg(floor(time/3600)%24)filter (where class = 1) - avg(floor(time/3600)%24) filter(where class = 0),3) as diff from transactions

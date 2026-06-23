@@ -1,0 +1,3 @@
+type,v14_avg,v4_avg,v12_avg,total_txns,pct_of_total
+Legit,0.012,-0.008,0.011,284315,99.8273
+Fraud,-6.972,4.542,-6.259,492,0.1727

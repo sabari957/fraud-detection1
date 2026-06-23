@@ -1,0 +1,1 @@
+select * from rolling_7hr_avg limit 5;
